@@ -1,0 +1,110 @@
+{
+  "quote_id": "BATH-20250807-223825",
+  "generated_at": "2025-08-07T22:38:25.828229",
+  "zone": "Bathroom",
+  "city": "Marseille",
+  "area_m2": 4.0,
+  "budget_conscious": true,
+  "tasks": [
+    {
+      "task_name": "remove old tiles",
+      "labor_cost": 144.0,
+      "material_cost": 0.0,
+      "estimated_duration": "0.4 day(s)",
+      "vat_rate": 20.0,
+      "vat_amount": 28.8,
+      "margin": 17.28,
+      "subtotal": 161.28,
+      "total_price": 190.08,
+      "confidence_score": 1.0,
+      "complexity": "low",
+      "skill_required": "apprentice"
+    },
+    {
+      "task_name": "redo plumbing for shower",
+      "labor_cost": 491.4,
+      "material_cost": 120.0,
+      "estimated_duration": "1.4 day(s)",
+      "vat_rate": 5.5,
+      "vat_amount": 33.63,
+      "margin": 122.28,
+      "subtotal": 733.68,
+      "total_price": 767.31,
+      "confidence_score": 1.0,
+      "complexity": "high",
+      "skill_required": "expert"
+    },
+    {
+      "task_name": "replace toilet",
+      "labor_cost": 135.0,
+      "material_cost": 250.0,
+      "estimated_duration": "0.4 day(s)",
+      "vat_rate": 5.5,
+      "vat_amount": 21.18,
+      "margin": 61.6,
+      "subtotal": 446.6,
+      "total_price": 467.78,
+      "confidence_score": 1.0,
+      "complexity": "medium",
+      "skill_required": "journeyman"
+    },
+    {
+      "task_name": "install vanity",
+      "labor_cost": 180.0,
+      "material_cost": 350.0,
+      "estimated_duration": "0.5 day(s)",
+      "vat_rate": 5.5,
+      "vat_amount": 29.15,
+      "margin": 84.8,
+      "subtotal": 614.8,
+      "total_price": 643.95,
+      "confidence_score": 1.0,
+      "complexity": "medium",
+      "skill_required": "journeyman"
+    },
+    {
+      "task_name": "repaint walls",
+      "labor_cost": 151.2,
+      "material_cost": 36.0,
+      "estimated_duration": "0.4 day(s)",
+      "vat_rate": 20.0,
+      "vat_amount": 37.44,
+      "margin": 22.46,
+      "subtotal": 209.66,
+      "total_price": 247.1,
+      "confidence_score": 1.0,
+      "complexity": "low",
+      "skill_required": "apprentice"
+    },
+    {
+      "task_name": "lay new ceramic floor tiles",
+      "labor_cost": 342.0,
+      "material_cost": 180.0,
+      "estimated_duration": "0.9 day(s)",
+      "vat_rate": 20.0,
+      "vat_amount": 104.4,
+      "margin": 91.87,
+      "subtotal": 613.87,
+      "total_price": 718.27,
+      "confidence_score": 1.0,
+      "complexity": "medium",
+      "skill_required": "journeyman"
+    }
+  ],
+  "summary": {
+    "total_labor": 1443.6,
+    "total_materials": 936.0,
+    "total_margin": 400.29,
+    "total_vat": 254.6,
+    "grand_total": 3034.49
+  },
+  "global_confidence_score": 1.0,
+  "confidence_flag": false,
+  "confidence_level": "high",
+  "estimated_total_duration": "4.0 days",
+  "pricing_notes": [
+    "Pricing optimized for budget-conscious client with reduced margins",
+    "City-specific pricing applied for Marseille",
+    "VAT rates applied according to French tax regulations"
+  ]
+}
